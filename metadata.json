@@ -1,0 +1,6 @@
+{
+  "name": "Color Clash",
+  "description": "Competitive 2–8 player online multiplayer territory-capture arcade game built with Phaser 3, React, TypeScript, and Socket.IO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
